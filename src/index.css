@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+a {
+  color: white;
+}
+
+.page {
+  margin: auto;
+  text-align: center;
+  width: 90%;
+  max-width: 840px;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+header {
+  padding: 20px;
+}
+
+header h1 {
+  display: inline-block;
+}
+nav {
+  display: inline-block;
+  text-transform: uppercase;
+}
+
+.hotdog {
+  width: 100px;
+}
+
+ul, li {
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav li {
+  display: inline-block;
+  margin-right: 10px;  
+}
+
+.show-archive, .contact {
+  text-align: left;
+}
+
+figure {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 0 30px 0;
+}
+
+img {
+  width: 100%;
+}
+
+figure img {
+  outline: 5px solid #fff;
+}
