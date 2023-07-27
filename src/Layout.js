@@ -40,10 +40,7 @@ export default function Layout() {
           </ul>
         </nav>
         </header>
-       
-  
-        <hr />
-  
+         
         <Outlet />
         <footer>
           © Wimps, {new Date().getFullYear()}
