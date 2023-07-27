@@ -4,7 +4,6 @@ export default function Home() {
     return (
       <section className="home">
         <img className="seward-park" src={poster} />
-        wimps_sewardPark_printposter_2023
       <div>
         <hr />
           <h2>Upcomming Shows</h2>
