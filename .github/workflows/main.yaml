@@ -23,7 +23,7 @@ jobs:
       with:
         server: buckingham.dreamhost.com
         username: rvratner
-        password: ${{ secrets.ftp-password }}
+        password: ${{ secrets.FTP_PASSWORD }}
         exclude: |
           **/.git*
           **/.git*/**
