@@ -26,7 +26,7 @@ jobs:
         server: buckingham.dreamhost.com
         username: rvratner
         password: ${{ secrets.FTP_PASSWORD }}
-        local-dir: build
+        local-dir: dist
         server-dir: thesewimps.com
         exclude: |
           **/.git*
