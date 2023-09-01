@@ -7,7 +7,7 @@ export default function Home() {
           {/* MOM */}
           <iframe width="560" title="MOM" height="315" src="https://www.youtube.com/embed/fZa-0SNx2pk" allowFullScreen></iframe>
           <ul>
-            <li></li>
+            <li>Bumbershoot: Saturday, Sept 2nd, @ Seattle Center</li>
           </ul>
           <h3>
             <a href="http://www.bandsintown.com/wimps/start_tracking">Notify me when wimps come to town</a>
