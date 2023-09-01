@@ -1,5 +1,6 @@
 import { Outlet, Link, NavLink } from "react-router-dom";
 import logo from "./img/hotdog1.jpg";
+import cityLights from './img/BandcampCover.jpg';
 
 export default function Layout() {
     const linkStyle = (isActive) => ({
@@ -17,7 +18,7 @@ export default function Layout() {
             <NavLink
               to="/"
               style={({ isActive }) => (linkStyle(isActive))}>
-                Shows
+                Home
               </NavLink>
             </li>
             <li>
@@ -39,13 +40,14 @@ export default function Layout() {
             </li>
           </ul>
         </nav>
+        <a href="https://thesewimps.bandcamp.com/album/city-lights"><img src={cityLights} alt="city scape art" /></a>
         </header>
          
         <Outlet />
         <footer>
           © Wimps, {new Date().getFullYear()}
           <br />
-          <div><img className="hotdog" src={logo} /></div>
+          <div><img className="hotdog" alt="hotdog" src={logo} /></div>
         </footer>
       </div>
     );

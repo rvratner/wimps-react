@@ -34,7 +34,7 @@ export default function ShowArchive() {
         <li>8/25 @ Camp Daze (Missoula)</li>
         <li>8/24 @ The Bartlett w/ Bad Motivators, Itchy Kitty</li>
         <li>8/11 @ Alphaville w/ Monograms, Human People, Patio</li>
-        <li>8/10 @ Berlin w/ Ellen and the Degenerates, High Pony</li>
+        <li>8/10 @ Berlin w/ Ellen and the Degenerates, High Pony (<a href="https://nymag.com/arts/all/to-do-2018-08-06/">preview</a>)</li>
         <li>8/09 @ Boot & Saddle w/ Sky Farm, RunHideFight</li>
         <li>8/08 @ Black Cat (DC) w/ Bacchae</li>
         <li>8/07 @ Pinhook w/ Le Weekend</li>
@@ -290,8 +290,8 @@ export default function ShowArchive() {
                 <li>08/10 @ The Townhouse (Sacramento) w/ Bad Daddies, Godspeed 209</li>
                 <li>08/09 @ Backspace (PDX) w/ Pink Slime, Little Pilgrims</li>
                 <li>08/02 @ Funhouse (Pizzafest) w/ Shannon and the Clams</li>
-                <li>07/19 @ Crocodile w/ The Intelligence, Unnatural Helpers, DREAMSALON (<a href="http://www.flickr.com/photos/mariannesp/sets/72157630674309770/">pics</a>&nbsp;|&nbsp;<a href="http://lineout.thestranger.com/lineout/archives/2012/07/20/wimps-pass-the-pro-stage-challenge">review1</a>,&nbsp;<a href="http://gtr1ab.wordpress.com/2012/07/19/solid-state-2/">review2</a>,&nbsp;<a href="http://open.salon.com/blog/mariannesp/2012/07/22/photos_the_intelligence_everybodys_got_it_easy_but_me_album_release_show_w_unnatural_helpers_dream_salon_wimps_seattle_71912">review3</a>)</li>
-                <li>07/09 @ Funhouse w/ The Mallard, Stickers, Christmas (<a href="http://www.flickr.com/photos/invisiblehour/sets/72157630510142718/">pics</a>)</li>
+                <li>07/19 @ Crocodile w/ The Intelligence, Unnatural Helpers, DREAMSALON (<a rel="noreferrer" href="http://www.flickr.com/photos/mariannesp/sets/72157630674309770/">pics</a>&nbsp;|&nbsp;<a href="http://lineout.thestranger.com/lineout/archives/2012/07/20/wimps-pass-the-pro-stage-challenge">review1</a>,&nbsp;<a href="http://gtr1ab.wordpress.com/2012/07/19/solid-state-2/">review2</a>,&nbsp;<a href="http://open.salon.com/blog/mariannesp/2012/07/22/photos_the_intelligence_everybodys_got_it_easy_but_me_album_release_show_w_unnatural_helpers_dream_salon_wimps_seattle_71912">review3</a>)</li>
+                <li>07/09 @ Funhouse w/ The Mallard, Stickers, Christmas (<a rel="noreferrer" href="http://www.flickr.com/photos/invisiblehour/sets/72157630510142718/">pics</a>)</li>
                 <li>07/08 @ Doug Fir (PDX) w/ The Mallard</li>
                 <li>06/08 @ Rendezvous with Wax Idols, White Lung</li>
                 <li>06/09 @ Logan's Pub (Victoria, BC) w/ The Maxines</li>
@@ -299,14 +299,14 @@ export default function ShowArchive() {
                 <li>06/09 @ Earthquake Shake w/ The Maxines, Bad Channels, Teledrome (Victoria)</li>
                 <li>06/08 @ Rendezvous with Wax Idols, White Lung</li>
                 <li>05/04 @ Funhouse w/ Grave Babies, Posse, Haunted Horses</li>
-                <li>04/28 @ Sonic Reducer (KEXP) (<a href="http://soundcloud.com/rachelratner/wimps-live-on-kexp" target="_blank">listen!</a>)</li>
+                <li>04/28 @ Sonic Reducer (KEXP) (<a rel="noreferrer" href="http://soundcloud.com/rachelratner/wimps-live-on-kexp" target="_blank">listen!</a>)</li>
                 <li>04/14 @ Rendezvous with Broken Nobles, Ziskis, Fuzzy Cloaks</li>
                 <li>04/05 @ Squeak and Squawk Fest (tacoma)</li>
-                <li>03/31 @ HER Magma Fest (<a href="http://www.flickr.com/photos/invisiblehour/sets/72157629356092818/with/7037354143/" target="_blank">pics</a>)</li>
-                <li>02/10 @ Black Lodge w/ SPURM, Uzi Rash, Unnatural Helpers (<a href="http://bit.ly/zvAKb9" target="_blank">show preview</a>)</li>
+                <li>03/31 @ HER Magma Fest (<a rel="noreferrer" href="http://www.flickr.com/photos/invisiblehour/sets/72157629356092818/with/7037354143/" target="_blank">pics</a>)</li>
+                <li>02/10 @ Black Lodge w/ SPURM, Uzi Rash, Unnatural Helpers (<a rel="noreferrer" href="http://bit.ly/zvAKb9" target="_blank">show preview</a>)</li>
                 <li>02/09 @ UW w/ Orca Team, Feet</li>
                 <li>01/13 @ Rendezvous w/ MK Speedial, Ships</li>
-                <li>01/07 @ Funhouse w/ Big Eyes, The Burns, Jaguar Paw (<a href="http://www.flickr.com/photos/invisiblehour/sets/72157628787852155/">pics</a>)</li>
+                <li>01/07 @ Funhouse w/ Big Eyes, The Burns, Jaguar Paw (<a rel="noreferrer" href="http://www.flickr.com/photos/invisiblehour/sets/72157628787852155/">pics</a>)</li>
                 </ul>
 
                 <h3>2011</h3>
