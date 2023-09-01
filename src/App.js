@@ -7,6 +7,7 @@ import Videos from './Videos';
 import Contact from './Contact';
 import ShowArchive from './ShowArchive';
 import NoMatch from "./NoMatch";
+import Shows from "./Shows";
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
           <Route path="videos" element={<Videos />} />
           <Route path="contact" element={<Contact />} />
           <Route path="pastshows" element={<ShowArchive />} />
+          <Route path="shows" element={<Shows />} />
 
           {/* Using path="*"" means "match anything", so this route
                 acts like a catch-all for URLs that we don't have explicit

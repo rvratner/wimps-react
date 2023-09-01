@@ -1,5 +1,5 @@
 import { Outlet, Link, NavLink } from "react-router-dom";
-import logo from "./img/hotdog1.jpg";
+import logo from "./img/hotdoglogo.jpg";
 import cityLights from './img/BandcampCover.jpg';
 
 export default function Layout() {
@@ -29,6 +29,13 @@ export default function Layout() {
               to="/videos"
               style={({ isActive }) => (linkStyle(isActive))}>
                 Videos
+              </NavLink>
+            </li>
+            <li>
+              <NavLink
+              to="/shows"
+              style={({ isActive }) => (linkStyle(isActive))}>
+                Shows
               </NavLink>
             </li>
             <li>
