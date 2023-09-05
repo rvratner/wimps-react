@@ -2,8 +2,8 @@ body {
   margin: 0;
   background-color: #0b182b;
   color: white;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -20,12 +20,13 @@ a {
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
     monospace;
 }
-/* header {
-  padding: 20px;
-} */
+
+.link {
+  color: rgb(255, 247, 171);
+}
 
 header h1 {
   display: inline-block;
@@ -39,7 +40,8 @@ nav {
   width: 100px;
 }
 
-ul, li {
+ul,
+li {
   list-style: none;
 }
 
@@ -50,10 +52,11 @@ nav a {
 
 nav li {
   display: inline-block;
-  margin-right: 10px;  
+  margin-right: 10px;
 }
 
-.show-archive, .contact {
+.show-archive,
+.contact {
   text-align: left;
 }
 
@@ -69,4 +72,9 @@ img {
 
 figure img {
   outline: 5px solid #fff;
+}
+
+.shows ul {
+  text-align: left;
+  line-height: 2;
 }
