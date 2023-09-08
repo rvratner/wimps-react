@@ -64,7 +64,7 @@ export default function Layout() {
 
       <Outlet />
       <footer>
-        © Wimps, {new Date().getFullYear()}
+        © wimps, {new Date().getFullYear()}
         <br />
         <div>
           <img className="hotdog" alt="hotdog" src={logo} />
