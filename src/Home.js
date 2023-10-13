@@ -12,7 +12,7 @@ export default function Home() {
           target="_blank"
           className="link"
         >
-          Pre Order Today!
+          Buy Now!
         </a>
       </h2>
       {/* MOM */}
@@ -21,6 +21,14 @@ export default function Home() {
         title="MOM"
         height="315"
         src="https://www.youtube.com/embed/fZa-0SNx2pk"
+        allowFullScreen
+      ></iframe>
+      {/* LAKE WASHINGTON */}
+      <iframe
+        width="560"
+        title="MOM"
+        height="315"
+        src="https://www.youtube.com/embed/yp6MWwsoLnQ"
         allowFullScreen
       ></iframe>
       <Shows home />

@@ -3,6 +3,8 @@ export default function Videos() {
       <div>
           {/* MOM */}
           <iframe width="560" title="MOM" height="315" src="https://www.youtube.com/embed/fZa-0SNx2pk" allowFullScreen></iframe>
+          {/* LAKE WASHINGTON */}
+          <iframe width="560" title="MOM" height="315" src="https://www.youtube.com/embed/yp6MWwsoLnQ" allowFullScreen></iframe>
           {/* INSOMNIA */}
           <iframe width="560" title="insomnia" height="315" src="https://www.youtube.com/embed/yxhfLFEDfIc" allowFullScreen></iframe>
           {/* GIANT BRAIN */}
