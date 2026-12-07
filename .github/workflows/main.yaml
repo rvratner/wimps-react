@@ -1,8 +1,22 @@
-on: push
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
 name: 🚀 Deploy website on push
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deploy at a time; a newer push waits rather than canceling a live deploy.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
-  web-deploy:
-    name: 🎉 Deploy
+  build:
+    name: 🔨 Build
     runs-on: ubuntu-latest
     steps:
     - name: 🚚 Get latest code
@@ -14,26 +28,28 @@ jobs:
         node-version: '22'
         cache: 'npm'
 
-    # Builds into dist/. public/.htaccess goes along with it, so the server
-    # answers /pastshows, /shows and the other pages with index.html.
-    - name: 🔨 Build Project
+    # Builds into dist/. GitHub Pages serves 404.html for any path it has no
+    # file for, so a copy of index.html there lets /pastshows, /shows and the
+    # other pages load when opened directly or refreshed.
+    - name: Build project
       run: |
         npm ci
         npm run build
+        cp dist/index.html dist/404.html
 
-    - name: 📂 Sync files
-      uses: SamKirkland/FTP-Deploy-Action@v4.3.4
+    - name: Upload site
+      uses: actions/upload-pages-artifact@v4
       with:
-        server: ftp.thesewimps.com
-        username: rvratner
-        password: ${{ secrets.FTP_PASSWORD }}
-        local-dir: dist/
-        server-dir: thesewimps.com/
-        exclude: |
-          **/.git*
-          **/.git*/**
-          **/node_modules/**
-          **/src/**
-          package-lock.json
-          package.json
-          README.md
+        path: dist/
+
+  deploy:
+    name: 🎉 Deploy
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+    - name: Deploy to GitHub Pages
+      id: deployment
+      uses: actions/deploy-pages@v4
