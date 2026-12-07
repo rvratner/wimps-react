@@ -6,20 +6,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: 🚚 Get latest code
-      uses: actions/checkout@v3
+      uses: actions/checkout@v5
 
-    - name: Use Node.js 16
-      uses: actions/setup-node@v2
+    - name: Use Node.js 22
+      uses: actions/setup-node@v5
       with:
-        node-version: '16'
-      
-    # - name: 🔨 Build Project
-    #   run: |
-    #     npm install
-    #     npm run build
-    - name: Server-side render
-      uses: brycedorn/react-snap-action@v1.0.2
-    
+        node-version: '22'
+        cache: 'npm'
+
+    # Builds into dist/. public/.htaccess goes along with it, so the server
+    # answers /pastshows, /shows and the other pages with index.html.
+    - name: 🔨 Build Project
+      run: |
+        npm ci
+        npm run build
+
     - name: 📂 Sync files
       uses: SamKirkland/FTP-Deploy-Action@v4.3.4
       with:
