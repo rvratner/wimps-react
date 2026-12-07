@@ -77,3 +77,30 @@ figure img {
 .shows ul {
   line-height: 2;
 }
+
+.archive-search input {
+  width: 100%;
+  max-width: 360px;
+  box-sizing: border-box;
+  padding: 8px 12px;
+  font: inherit;
+  color: white;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 4px;
+}
+
+.archive-search input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.archive-search input:focus {
+  outline: none;
+  border-color: rgb(255, 247, 171);
+}
+
+.archive-search-count {
+  margin: 8px 0 0;
+  font-size: 0.9em;
+  color: rgba(255, 255, 255, 0.7);
+}
