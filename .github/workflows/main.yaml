@@ -24,7 +24,7 @@ jobs:
     - name: 📂 Sync files
       uses: SamKirkland/FTP-Deploy-Action@v4.3.4
       with:
-        server: buckingham.dreamhost.com
+        server: ftp.thesewimps.com
         username: rvratner
         password: ${{ secrets.FTP_PASSWORD }}
         local-dir: dist/
