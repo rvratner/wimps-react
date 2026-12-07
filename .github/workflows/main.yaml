@@ -28,13 +28,17 @@ jobs:
         node-version: '22'
         cache: 'npm'
 
-    # Builds into dist/. GitHub Pages serves 404.html for any path it has no
-    # file for, so a copy of index.html there lets /pastshows, /shows and the
-    # other pages load when opened directly or refreshed.
+    # Builds into dist/. GitHub Pages serves pastshows.html for /pastshows, so
+    # a copy of index.html per page lets each one load with a normal 200 when
+    # opened directly. Add a page's path here when App.js gets a new route.
+    # 404.html catches any other path, so the app can show its "not found" page.
     - name: Build project
       run: |
         npm ci
         npm run build
+        for page in videos contact pastshows shows; do
+          cp dist/index.html "dist/$page.html"
+        done
         cp dist/index.html dist/404.html
 
     - name: Upload site
