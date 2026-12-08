@@ -57,6 +57,7 @@ const archive = [
       <>11/4 @ The Fixin' To (PDX) w/ Mini Blinds, Scorch</>,
       <>10/13 @ Clockout w/ Hell Baby, Debt Rag, Rat Queen</>,
       <>9/2 @ Bumbershoot</>,
+      <>8/12 @ Seward Park Ampitheater w/ Soft Eyes</>,
       <>6/24 @ Wallingford Porchfest</>,
       <>5/28 @ Tractor Tavern w/ Soft Boiled, Catch Rabbit</>,
     ],
