@@ -57,7 +57,7 @@ const archive = [
       <>11/4 @ The Fixin' To (PDX) w/ Mini Blinds, Scorch</>,
       <>10/13 @ Clockout w/ Hell Baby, Debt Rag, Rat Queen</>,
       <>9/2 @ Bumbershoot</>,
-      <>8/12 @ Seward Park Ampitheater w/ Soft Eyes</>,
+      <>8/12 @ Seward Park Amphitheater w/ Soft Eyes</>,
       <>6/24 @ Wallingford Porchfest</>,
       <>5/28 @ Tractor Tavern w/ Soft Boiled, Catch Rabbit</>,
     ],
@@ -65,7 +65,7 @@ const archive = [
   {
     year: "2022",
     shows: [
-      <>8/14 @ Seward Park Ampitheater w/ Tissue</>,
+      <>8/14 @ Seward Park Amphitheater w/ Tissue</>,
       <>7/18 @ Add a Ball Records</>,
     ],
   },
@@ -373,7 +373,7 @@ const archive = [
       <>09/12 @ Biltmore Cabaret (Vancouver) w/ Flintettes, Maniac</>,
       <>08/30 @ Werewolf Vacation</>,
       <>08/16 @ Total Feset (MT)</>,
-      <>08/15 @ Mural Ampitheater (SEA) KEXP Concerts at the Mural</>,
+      <>08/15 @ Mural Amphitheater (SEA) KEXP Concerts at the Mural</>,
       <>08/13 @ Hemlock w/ Big Tits, Mane</>,
       <>08/12 @ Ham & Eggs (LA) w/ Gal Pals</>,
       <>08/11 @ Tower Bar w/ Bat Lords, The Burdens</>,
